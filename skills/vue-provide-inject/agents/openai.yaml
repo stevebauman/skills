@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Provide Inject"
+  short_description: "Apply Vue provide inject guidance"
+
+policy:
+  allow_implicit_invocation: true

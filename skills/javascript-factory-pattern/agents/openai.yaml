@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Factory Pattern"
+  short_description: "Apply JavaScript factory pattern guidance"
+
+policy:
+  allow_implicit_invocation: true

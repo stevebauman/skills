@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Flyweight Pattern"
+  short_description: "Apply JavaScript flyweight pattern guidance"
+
+policy:
+  allow_implicit_invocation: true

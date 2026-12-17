@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Import On Visibility"
+  short_description: "Apply JavaScript import on visibility guidance"
+
+policy:
+  allow_implicit_invocation: true

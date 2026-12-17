@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Prototype Pattern"
+  short_description: "Apply JavaScript prototype pattern guidance"
+
+policy:
+  allow_implicit_invocation: true

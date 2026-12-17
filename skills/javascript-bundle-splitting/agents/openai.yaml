@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Bundle Splitting"
+  short_description: "Apply JavaScript bundle splitting guidance"
+
+policy:
+  allow_implicit_invocation: true

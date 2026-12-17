@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Render Functions"
+  short_description: "Apply Vue render functions guidance"
+
+policy:
+  allow_implicit_invocation: true

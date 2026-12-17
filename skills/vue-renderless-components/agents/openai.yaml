@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Renderless Components"
+  short_description: "Apply Vue renderless components guidance"
+
+policy:
+  allow_implicit_invocation: true

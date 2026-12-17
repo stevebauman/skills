@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Static Import"
+  short_description: "Apply JavaScript static import guidance"
+
+policy:
+  allow_implicit_invocation: true

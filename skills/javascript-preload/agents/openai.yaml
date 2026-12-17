@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Preload"
+  short_description: "Apply JavaScript preload guidance"
+
+policy:
+  allow_implicit_invocation: true

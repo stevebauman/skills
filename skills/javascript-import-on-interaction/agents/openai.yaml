@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Import On Interaction"
+  short_description: "Apply JavaScript import on interaction guidance"
+
+policy:
+  allow_implicit_invocation: true

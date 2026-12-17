@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Dynamic Components"
+  short_description: "Apply Vue dynamic components guidance"
+
+policy:
+  allow_implicit_invocation: true

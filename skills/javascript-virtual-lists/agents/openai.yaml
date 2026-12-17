@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Virtual Lists"
+  short_description: "Apply JavaScript virtual lists guidance"
+
+policy:
+  allow_implicit_invocation: true

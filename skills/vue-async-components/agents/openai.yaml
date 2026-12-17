@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Async Components"
+  short_description: "Apply Vue async components guidance"
+
+policy:
+  allow_implicit_invocation: true

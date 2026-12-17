@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Provider Pattern"
+  short_description: "Apply JavaScript provider pattern guidance"
+
+policy:
+  allow_implicit_invocation: true

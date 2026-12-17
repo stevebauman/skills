@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Data Provider"
+  short_description: "Apply Vue data provider guidance"
+
+policy:
+  allow_implicit_invocation: true

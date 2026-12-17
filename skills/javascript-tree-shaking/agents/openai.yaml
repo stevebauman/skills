@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Tree Shaking"
+  short_description: "Apply JavaScript tree shaking guidance"
+
+policy:
+  allow_implicit_invocation: true

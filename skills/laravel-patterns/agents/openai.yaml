@@ -1,0 +1,6 @@
+interface:
+  display_name: "Laravel Patterns"
+  short_description: "Choose proven patterns for Laravel architecture"
+
+policy:
+  allow_implicit_invocation: true

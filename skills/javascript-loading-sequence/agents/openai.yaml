@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Loading Sequence"
+  short_description: "Apply JavaScript loading sequence guidance"
+
+policy:
+  allow_implicit_invocation: true

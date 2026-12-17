@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Composables"
+  short_description: "Apply Vue composables guidance"
+
+policy:
+  allow_implicit_invocation: true

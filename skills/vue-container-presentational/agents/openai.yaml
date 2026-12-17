@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Container Presentational"
+  short_description: "Apply Vue container presentational guidance"
+
+policy:
+  allow_implicit_invocation: true

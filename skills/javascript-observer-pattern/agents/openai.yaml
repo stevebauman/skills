@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Observer Pattern"
+  short_description: "Apply JavaScript observer pattern guidance"
+
+policy:
+  allow_implicit_invocation: true

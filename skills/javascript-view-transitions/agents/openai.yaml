@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: View Transitions"
+  short_description: "Apply JavaScript view transitions guidance"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Prefetch"
+  short_description: "Apply JavaScript prefetch guidance"
+
+policy:
+  allow_implicit_invocation: true

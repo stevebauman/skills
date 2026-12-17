@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Dynamic Import"
+  short_description: "Apply JavaScript dynamic import guidance"
+
+policy:
+  allow_implicit_invocation: true

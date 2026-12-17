@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Mixin Pattern"
+  short_description: "Apply JavaScript mixin pattern guidance"
+
+policy:
+  allow_implicit_invocation: true

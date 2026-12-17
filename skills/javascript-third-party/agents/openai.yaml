@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Third Party"
+  short_description: "Apply JavaScript third party guidance"
+
+policy:
+  allow_implicit_invocation: true

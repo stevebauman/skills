@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Singleton Pattern"
+  short_description: "Apply JavaScript singleton pattern guidance"
+
+policy:
+  allow_implicit_invocation: true

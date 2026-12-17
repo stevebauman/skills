@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Vite Bundle Optimization"
+  short_description: "Apply JavaScript vite bundle optimization guidance"
+
+policy:
+  allow_implicit_invocation: true

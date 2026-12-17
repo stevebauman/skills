@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Script Setup"
+  short_description: "Apply Vue script setup guidance"
+
+policy:
+  allow_implicit_invocation: true

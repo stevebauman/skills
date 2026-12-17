@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Islands Architecture"
+  short_description: "Apply JavaScript islands architecture guidance"
+
+policy:
+  allow_implicit_invocation: true

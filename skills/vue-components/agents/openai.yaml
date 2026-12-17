@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue: Components"
+  short_description: "Apply Vue components guidance"
+
+policy:
+  allow_implicit_invocation: true

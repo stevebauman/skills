@@ -1,0 +1,6 @@
+interface:
+  display_name: "JavaScript: Route Based"
+  short_description: "Apply JavaScript route based guidance"
+
+policy:
+  allow_implicit_invocation: true
